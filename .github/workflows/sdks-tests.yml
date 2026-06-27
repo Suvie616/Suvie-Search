@@ -168,7 +168,7 @@ jobs:
         with:
           repository: meilisearch/meilisearch-js
       - name: Install pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
       - name: Setup node
         uses: actions/setup-node@v6
         with:
@@ -326,7 +326,7 @@ jobs:
         with:
           repository: meilisearch/meilisearch-js-plugins
       - name: Install pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
       - name: Setup node
         uses: actions/setup-node@v6
         with:
